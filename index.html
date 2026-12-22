@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="void">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Keep first: a meta CSP only governs what comes after it. scripts/harden-csp.mjs swaps 'unsafe-inline' for hashes on real deploys. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.scdn.co; font-src 'self' data:; connect-src 'self' https://lrclib.net; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#060609" />
+    <meta name="description" content="SIGIL/100: the 100 songs on the chart right now, forged in liquid chrome." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060609'/%3E%3Cpath fill='%23eeedf3' d='M16 2C17 12 20 15 30 16C20 17 17 20 16 30C15 20 12 17 2 16C12 15 15 12 16 2Z'/%3E%3Cpath fill='%23ff3355' d='M16 11l3 5-3 5-3-5z'/%3E%3C/svg%3E"
+    />
+    <title>SIGIL/100 — the chart in liquid chrome</title>
+    <script>
+      try {
+        if (localStorage.getItem("sigil100:theme") === "bone") document.documentElement.dataset.theme = "bone";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>SIGIL/100 needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
